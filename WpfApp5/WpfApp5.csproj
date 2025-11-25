@@ -8,4 +8,12 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="הורדה.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="הורדה.jpg" />
+  </ItemGroup>
+
 </Project>

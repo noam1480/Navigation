@@ -49,5 +49,20 @@ namespace WpfApp5
         {
             Details2.Text = Cars2.SelectedItem.ToString();
         }
+        private void Page2click(object sender, RoutedEventArgs e)
+        {
+            NavigationService nav = NavigationService.GetNavigationService(this);
+            nav.Navigate(new Page2());
+        }
+        private void Page3click(object sender, RoutedEventArgs e)
+        {
+            NavigationService nav = NavigationService.GetNavigationService(this);
+            nav.Navigate(new Page3());
+        }
+        private void Page4click(object sender, RoutedEventArgs e)
+        {
+            NavigationService nav = NavigationService.GetNavigationService(this);
+            nav.Navigate(new Page4());
+        }
     }
 }

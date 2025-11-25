@@ -24,5 +24,20 @@ namespace WpfApp5
         {
             InitializeComponent();
         }
+        private void Page1click(object sender, RoutedEventArgs e)
+        {
+            NavigationService nav = NavigationService.GetNavigationService(this);
+            nav.Navigate(new Page1());
+        }
+        private void Page2click(object sender, RoutedEventArgs e)
+        {
+            NavigationService nav = NavigationService.GetNavigationService(this);
+            nav.Navigate(new Page2());
+        }
+        private void Page4click(object sender, RoutedEventArgs e)
+        {
+            NavigationService nav = NavigationService.GetNavigationService(this);
+            nav.Navigate(new Page4());
+        }
     }
 }

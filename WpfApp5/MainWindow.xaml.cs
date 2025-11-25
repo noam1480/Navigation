@@ -20,5 +20,17 @@ namespace WpfApp5
         {
             InitializeComponent();
         }
+
+        private void PervPage(object sender, RoutedEventArgs e)
+        {
+            if (this.Frame.NavigationService.CanGoBack)
+                this.Frame.NavigationService.GoBack();
+        }
+
+        private void NextPage(object sender, RoutedEventArgs e)
+        {
+            if (this.Frame.NavigationService.CanGoForward)
+                this.Frame.NavigationService.GoForward();
+        }
     }
 }

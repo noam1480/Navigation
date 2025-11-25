@@ -9,6 +9,18 @@
       Title="Page3">
 
     <Grid Background="White">
-        <Calendar SelectionMode="SingleDate" />
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="0.3*"/>
+        </Grid.RowDefinitions>
+        <Calendar Grid.Row="0" SelectionMode="SingleDate" />
+        
+        <StackPanel Grid.Row="1">
+            <TextBlock>
+                    <Hyperlink Click="Page1click"  >Page1</Hyperlink>
+                    <Hyperlink Click="Page2click"  >Page2</Hyperlink>
+                    <Hyperlink Click="Page4click"  >Page4</Hyperlink>
+            </TextBlock>
+        </StackPanel>
     </Grid>
 </Page>

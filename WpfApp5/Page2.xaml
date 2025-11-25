@@ -8,7 +8,18 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="Page2">
 
-    <Grid>
-        <Image Source="/הורדה.jpg" />
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="0.3*"/>
+        </Grid.RowDefinitions>
+        <Image Grid.Row="0" Source="/הורדה.jpg" />
+        <StackPanel Grid.Row="1">
+            <TextBlock>
+                    <Hyperlink Click="Page1click"  >Page1</Hyperlink>
+                    <Hyperlink Click="Page3click"  >Page3</Hyperlink>
+                    <Hyperlink Click="Page4click"  >Page4</Hyperlink>
+            </TextBlock>
+        </StackPanel>
     </Grid>
 </Page>

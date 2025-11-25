@@ -76,7 +76,9 @@
             </Border>
             <StackPanel Grid.Row="3">
                 <TextBlock>
-                    <Hyperlink> aaa</Hyperlink>
+                    <Hyperlink Click="Page2click"  >Page2</Hyperlink>
+                    <Hyperlink Click="Page3click"  >Page3</Hyperlink>
+                    <Hyperlink Click="Page4click"  >Page4</Hyperlink>
                 </TextBlock>
             </StackPanel>
         </Grid>
